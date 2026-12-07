@@ -65,10 +65,12 @@ nav a:hover {
     padding: 60px 20px;
     text-align: center;
 }
+
 #projects h2 {
     color: var(--coffee);
     font-size: 2rem;
 }
+
 .project-list {
     display: flex;
     gap: 20px;
@@ -87,6 +89,7 @@ nav a:hover {
 .project:hover {
     transform: translateY(-10px);
 }
+
 @media (max-width: 768px) {
     .project-list {
         flex-direction: column;
