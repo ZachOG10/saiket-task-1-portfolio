@@ -2,7 +2,7 @@
 
 A responsive personal portfolio with a themed design, a projects section, and a contact form with JavaScript validation. Built as Task 1 of my Full Stack Development internship at Saiket Systems.
 
-**Live site:** https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/
+**Live site:**  https://zachog10.github.io/saiket-task-1-portfolio/
 
 ![Portfolio screenshot](assets/screenshot.png)
 
@@ -15,12 +15,13 @@ A responsive personal portfolio with a themed design, a projects section, and a 
 
 ## Built with
 - HTML5
-- CSS3 (Flexbox, custom properties)
-- Bootstrap 5
-- JavaScript (DOM manipulation, event handling, regular expressions)
+- CSS
+- Bootstrap
+- JavaScript
 
 ## Run locally
-1. Clone the repository
+1. Clone the repository: https://github.com/ZachOG10/saiket-task-1-portfolio.git
+
 2. Open `index.html` in your browser
 
 ## What I learned
