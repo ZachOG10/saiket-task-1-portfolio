@@ -4,6 +4,10 @@
     --cream: #F5EFE6;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     margin: 0;
     background-color: var(--cream);
@@ -48,6 +52,10 @@ body {
 
 section h2 {
     color: var(--coffee);
+}
+
+section {
+    scroll-margin-top: 56px;
 }
 
 .card {
